@@ -1,0 +1,1 @@
+import{_ as o}from"./DlAUqK2U.js";import{c as t,a as r,o as s}from"./Bxejsj1Q.js";const n={};function a(c,e){return s(),t("div",null,[...e[0]||(e[0]=[r("h1",null,"About Us",-1)])])}const u=o(n,[["render",a]]);export{u as default};

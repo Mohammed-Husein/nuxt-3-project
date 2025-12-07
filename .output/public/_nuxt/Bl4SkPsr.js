@@ -1,0 +1,1 @@
+import{_ as r}from"./DlAUqK2U.js";import{V as t}from"./BPC7oyrE.js";import{k as e,w as n,o as a,a as s}from"./Bxejsj1Q.js";import"./B7fXFUhk.js";import"./BPTzJIPT.js";const i={};function c(f,o){return a(),e(t,null,{default:n(()=>[...o[0]||(o[0]=[s("h1",null,"sign-up",-1)])]),_:1})}const d=r(i,[["render",c]]);export{d as default};

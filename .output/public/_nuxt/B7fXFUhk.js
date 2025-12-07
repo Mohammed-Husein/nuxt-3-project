@@ -1,0 +1,1 @@
+import{C as t,a6 as r}from"./Bxejsj1Q.js";const s=t({class:[String,Array,Object],style:{type:[String,Array,Object],default:null}},"component");function o(e){const n=r("useRender");n.render=e}const c=t({tag:{type:[String,Object,Function],default:"div"}},"tag");export{s as a,c as m,o as u};

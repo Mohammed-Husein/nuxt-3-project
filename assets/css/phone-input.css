@@ -1,0 +1,45 @@
+.vue-phone-input {
+  background: #21419214 !important;
+  padding: 5px 0 !important;
+  border-radius: 6px !important;
+  font-size: 15px !important;
+  width: 100% !important;
+  border: 1px solid transparent !important;
+  transition: all 0.2s ease !important;
+}
+
+.vue-phone-input:hover {
+  box-shadow: 0 0 2px 1px #3b6bd1 !important;
+}
+
+.vue-phone-input:focus-within {
+  border: 1px solid #3b6bd1 !important;
+  box-shadow: 0 0 2px 1px #3b6bd1 !important;
+}
+
+/* Adjust inner input inside vue-tel-input */
+.vue-phone-input input {
+  background: transparent !important;
+  border: none !important;
+  font-size: 15px !important;
+  color: #111827 !important;
+  padding-left: 0.5rem !important;
+  outline: none !important;
+  width: 100% !important;
+}
+
+/* Flag container (remove background behind flag) */
+.vue-phone-input .vti__flag-container {
+  background: transparent !important;
+  border: none !important;
+  margin-left: 6px !important;
+  padding: 0 !important;
+}
+
+
+/* Add right border between country code and input */
+.vue-phone-input .vti__dropdown {
+  border-right: 1px solid #8eaff5 !important;
+  padding-right: 6px !important;
+  margin-right: 6px !important;
+}
