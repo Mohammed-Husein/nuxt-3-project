@@ -15,7 +15,7 @@ declare module "#build/test-component-wrapper.mjs";
 declare module "#build/vuetify-nuxt-plugin.client.mjs";
 declare module "#build/vuetify-nuxt-plugin.server.mjs";
 declare module "#build/devtools/settings.mjs";
-declare module "#build/runtime.vue-devtools-client.Y0MsZr0YK1c5olb11JhqtuyExiSAk7mSYSYHVtdISYA.js";
+declare module "#build/runtime.vue-devtools-client.fTbt9XUzmmg8kJffKSrPCvwBmHrIbZcg2vwnDOsrsgg.js";
 declare module "#build/routes.mjs";
 declare module "#build/pages.mjs";
 declare module "#build/router.options.mjs";

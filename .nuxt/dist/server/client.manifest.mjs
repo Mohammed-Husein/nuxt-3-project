@@ -1,1 +1,1 @@
-export { default } from "file:///C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
+export { default } from "file:///C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(5)/nuxt-3-project/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
