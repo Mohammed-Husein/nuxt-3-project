@@ -1,7 +1,9 @@
 <script lang="ts" setup>
   import Links from "@/components/navigation/navbar";
   import { useCartsStore } from '@/pages/carts/cart';
-
+import { useI18n } from '~/composables/useI18n'
+import { useToast } from "~/composables/useToast";
+import { useAuth } from "~/composables/useAuth";
   const toast = useToast();
   const route = useRoute();
   const { t } = useI18n();

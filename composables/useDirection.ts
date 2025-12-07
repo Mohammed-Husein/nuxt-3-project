@@ -1,3 +1,5 @@
+import { useI18n } from '~/composables/useI18n'
+
 export const useDirection = () => {
   const { locale } = useI18n()
   

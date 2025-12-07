@@ -17,8 +17,6 @@ type LazyComponent<T> = DefineComponent<HydrationStrategies, {}, {}, {}, {}, {},
 export const IconsGooglePlay: typeof import("../components/Icons/GooglePlay.vue")['default']
 export const IconsTabler: typeof import("../components/Icons/Tabler.vue")['default']
 export const LayoutFooter: typeof import("../components/Layout/Footer.vue")['default']
-export const LayoutHero: typeof import("../components/Layout/Hero.vue")['default']
-export const LayoutJewelrySection: typeof import("../components/Layout/JewelrySection.vue")['default']
 export const LayoutLangsMenu: typeof import("../components/Layout/LangsMenu.vue")['default']
 export const LayoutNavbar: typeof import("../components/Layout/Navbar.vue")['default']
 export const LoginDialog: typeof import("../components/LoginDialog.vue")['default']
@@ -51,8 +49,6 @@ export const NuxtIsland: typeof import("../node_modules/nuxt/dist/app/components
 export const LazyIconsGooglePlay: LazyComponent<typeof import("../components/Icons/GooglePlay.vue")['default']>
 export const LazyIconsTabler: LazyComponent<typeof import("../components/Icons/Tabler.vue")['default']>
 export const LazyLayoutFooter: LazyComponent<typeof import("../components/Layout/Footer.vue")['default']>
-export const LazyLayoutHero: LazyComponent<typeof import("../components/Layout/Hero.vue")['default']>
-export const LazyLayoutJewelrySection: LazyComponent<typeof import("../components/Layout/JewelrySection.vue")['default']>
 export const LazyLayoutLangsMenu: LazyComponent<typeof import("../components/Layout/LangsMenu.vue")['default']>
 export const LazyLayoutNavbar: LazyComponent<typeof import("../components/Layout/Navbar.vue")['default']>
 export const LazyLoginDialog: LazyComponent<typeof import("../components/LoginDialog.vue")['default']>

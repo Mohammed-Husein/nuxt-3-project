@@ -66,7 +66,8 @@
 import { useSpecialOfferStore } from '~/pages/specialOffer/specialoffer';
 import { useCartsStore } from '~/pages/carts/cart';
 import { useDisplay } from 'vuetify';
-
+import { useApi } from '~/composables/useApi';
+import { useToast } from '~/composables/useToast';
 const store = useSpecialOfferStore();
 const { specialOfferList } = storeToRefs(store);
 const cartStore = useCartsStore();

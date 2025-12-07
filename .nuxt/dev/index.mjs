@@ -3,39 +3,39 @@ import { Server } from 'node:http';
 import { resolve, dirname, join } from 'node:path';
 import nodeCrypto from 'node:crypto';
 import { parentPort, threadId } from 'node:worker_threads';
-import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent, fetchWithEvent, isEvent, eventHandler, setHeaders, sendRedirect, proxyRequest, getRequestHeader, setResponseHeaders, setResponseStatus, send, getRequestHeaders, setResponseHeader, appendResponseHeader, getRequestURL, getResponseHeader, removeResponseHeader, createError, getQuery as getQuery$1, readBody, createApp, createRouter as createRouter$1, toNodeListener, lazyEventHandler, getResponseStatus, getRouterParam, setHeader, getResponseStatusText } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/h3/dist/index.mjs';
-import { escapeHtml } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/@vue/shared/dist/shared.cjs.js';
-import { createRenderer, getRequestDependencies, getPreloadLinks, getPrefetchLinks } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/vue-bundle-renderer/dist/runtime.mjs';
-import { parseURL, withoutBase, joinURL, getQuery, withQuery, withTrailingSlash, decodePath, withLeadingSlash, withoutTrailingSlash, joinRelativeURL } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/ufo/dist/index.mjs';
-import destr, { destr as destr$1 } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/destr/dist/index.mjs';
-import { renderToString } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/vue/server-renderer/index.mjs';
-import { klona } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/klona/dist/index.mjs';
-import defu, { defuFn } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/defu/dist/defu.mjs';
-import { snakeCase } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/scule/dist/index.mjs';
-import { createHead as createHead$1, propsToString, renderSSRHead } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/unhead/dist/server.mjs';
-import { stringify, uneval } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/devalue/index.js';
-import { isVNode, toValue, isRef } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/vue/index.mjs';
-import { createHooks } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/hookable/dist/index.mjs';
-import { createFetch, Headers as Headers$1 } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/ofetch/dist/node.mjs';
-import { fetchNodeRequestHandler, callNodeRequestHandler } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/node-mock-http/dist/index.mjs';
-import { createStorage, prefixStorage } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/unstorage/dist/index.mjs';
-import unstorage_47drivers_47fs from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/unstorage/drivers/fs.mjs';
-import { digest } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/ohash/dist/index.mjs';
-import { toRouteMatcher, createRouter } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/radix3/dist/index.mjs';
+import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent, fetchWithEvent, isEvent, eventHandler, setHeaders, sendRedirect, proxyRequest, getRequestHeader, setResponseHeaders, setResponseStatus, send, getRequestHeaders, setResponseHeader, appendResponseHeader, getRequestURL, getResponseHeader, removeResponseHeader, createError, getQuery as getQuery$1, readBody, createApp, createRouter as createRouter$1, toNodeListener, lazyEventHandler, getResponseStatus, getRouterParam, setHeader, getResponseStatusText } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/h3/dist/index.mjs';
+import { escapeHtml } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/@vue/shared/dist/shared.cjs.js';
+import { createRenderer, getRequestDependencies, getPreloadLinks, getPrefetchLinks } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/vue-bundle-renderer/dist/runtime.mjs';
+import { parseURL, withoutBase, joinURL, getQuery, withQuery, withTrailingSlash, decodePath, withLeadingSlash, withoutTrailingSlash, joinRelativeURL } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/ufo/dist/index.mjs';
+import destr, { destr as destr$1 } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/destr/dist/index.mjs';
+import { renderToString } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/vue/server-renderer/index.mjs';
+import { klona } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/klona/dist/index.mjs';
+import defu, { defuFn } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/defu/dist/defu.mjs';
+import { snakeCase } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/scule/dist/index.mjs';
+import { createHead as createHead$1, propsToString, renderSSRHead } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/unhead/dist/server.mjs';
+import { stringify, uneval } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/devalue/index.js';
+import { isVNode, toValue, isRef } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/vue/index.mjs';
+import { createHooks } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/hookable/dist/index.mjs';
+import { createFetch, Headers as Headers$1 } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/ofetch/dist/node.mjs';
+import { fetchNodeRequestHandler, callNodeRequestHandler } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/node-mock-http/dist/index.mjs';
+import { createStorage, prefixStorage } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/unstorage/dist/index.mjs';
+import unstorage_47drivers_47fs from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/unstorage/drivers/fs.mjs';
+import { digest } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/ohash/dist/index.mjs';
+import { toRouteMatcher, createRouter } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/radix3/dist/index.mjs';
 import { readFile } from 'node:fs/promises';
-import consola, { consola as consola$1 } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/consola/dist/index.mjs';
-import { ErrorParser } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/youch-core/build/index.js';
-import { Youch } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/youch/build/index.js';
-import { SourceMapConsumer } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/source-map/source-map.js';
+import consola, { consola as consola$1 } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/consola/dist/index.mjs';
+import { ErrorParser } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/youch-core/build/index.js';
+import { Youch } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/youch/build/index.js';
+import { SourceMapConsumer } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/source-map/source-map.js';
 import { AsyncLocalStorage } from 'node:async_hooks';
-import { getContext } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/unctx/dist/index.mjs';
-import { captureRawStackTrace, parseRawStackTrace } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/errx/dist/index.js';
+import { getContext } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/unctx/dist/index.mjs';
+import { captureRawStackTrace, parseRawStackTrace } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/errx/dist/index.js';
 import { promises } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { dirname as dirname$1, resolve as resolve$1 } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/pathe/dist/index.mjs';
-import { walkResolver } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/node_modules/unhead/dist/utils.mjs';
+import { dirname as dirname$1, resolve as resolve$1 } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/pathe/dist/index.mjs';
+import { walkResolver } from 'file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/node_modules/unhead/dist/utils.mjs';
 
-const serverAssets = [{"baseName":"server","dir":"C:/Users/JUST FOR YOU/Desktop/nuxt3/server/assets"}];
+const serverAssets = [{"baseName":"server","dir":"C:/Users/JUST FOR YOU/Desktop/مجلد جديد (4)/nuxt-3-project/server/assets"}];
 
 const assets$1 = createStorage();
 
@@ -47,11 +47,11 @@ const storage = createStorage({});
 
 storage.mount('/assets', assets$1);
 
-storage.mount('root', unstorage_47drivers_47fs({"driver":"fs","readOnly":true,"base":"C:/Users/JUST FOR YOU/Desktop/nuxt3","watchOptions":{"ignored":[null]}}));
-storage.mount('src', unstorage_47drivers_47fs({"driver":"fs","readOnly":true,"base":"C:/Users/JUST FOR YOU/Desktop/nuxt3/server","watchOptions":{"ignored":[null]}}));
-storage.mount('build', unstorage_47drivers_47fs({"driver":"fs","readOnly":false,"base":"C:/Users/JUST FOR YOU/Desktop/nuxt3/.nuxt"}));
-storage.mount('cache', unstorage_47drivers_47fs({"driver":"fs","readOnly":false,"base":"C:/Users/JUST FOR YOU/Desktop/nuxt3/.nuxt/cache"}));
-storage.mount('data', unstorage_47drivers_47fs({"driver":"fs","base":"C:/Users/JUST FOR YOU/Desktop/nuxt3/.data/kv"}));
+storage.mount('root', unstorage_47drivers_47fs({"driver":"fs","readOnly":true,"base":"C:/Users/JUST FOR YOU/Desktop/مجلد جديد (4)/nuxt-3-project","watchOptions":{"ignored":[null]}}));
+storage.mount('src', unstorage_47drivers_47fs({"driver":"fs","readOnly":true,"base":"C:/Users/JUST FOR YOU/Desktop/مجلد جديد (4)/nuxt-3-project/server","watchOptions":{"ignored":[null]}}));
+storage.mount('build', unstorage_47drivers_47fs({"driver":"fs","readOnly":false,"base":"C:/Users/JUST FOR YOU/Desktop/مجلد جديد (4)/nuxt-3-project/.nuxt"}));
+storage.mount('cache', unstorage_47drivers_47fs({"driver":"fs","readOnly":false,"base":"C:/Users/JUST FOR YOU/Desktop/مجلد جديد (4)/nuxt-3-project/.nuxt/cache"}));
+storage.mount('data', unstorage_47drivers_47fs({"driver":"fs","base":"C:/Users/JUST FOR YOU/Desktop/مجلد جديد (4)/nuxt-3-project/.data/kv"}));
 
 function useStorage(base = "") {
   return base ? prefixStorage(storage, base) : storage;
@@ -1348,13 +1348,13 @@ if (!window.__NUXT_DEVTOOLS_TIME_METRIC__) {
 window.__NUXT_DEVTOOLS_TIME_METRIC__.appInit = Date.now()
 `;
 
-const _wlO3KjN6mwsnyZEPBHU7_x8S6lDqVxunpxtSMDVe2M = (function(nitro) {
+const _NWcnhMM7CJz_exHgGcS9vWqt44PX5MWbSwLpIOteI = (function(nitro) {
   nitro.hooks.hook("render:html", (htmlContext) => {
     htmlContext.head.push(`<script>${script}<\/script>`);
   });
 });
 
-const rootDir = "C:/Users/JUST FOR YOU/Desktop/nuxt3";
+const rootDir = "C:/Users/JUST FOR YOU/Desktop/مجلد جديد (4)/nuxt-3-project";
 
 const appHead = {"meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"name":"description","content":"Developer Test - Your trusted destination for electronics, jewelry, and fashion"},{"name":"keywords","content":"electronics, jewelry, men clothing, women clothing, online shopping"},{"property":"og:title","content":"Developer Test"},{"property":"og:description","content":"Developer Test - Your trusted destination for electronics, jewelry, and fashion"},{"property":"og:type","content":"website"},{"name":"twitter:card","content":"summary_large_image"}],"link":[{"rel":"icon","type":"image/png","href":"/icons/app-icons/DEVELOPER TEST - Logo.png"}],"style":[],"script":[],"noscript":[],"htmlAttrs":{"lang":"en","dir":"ltr"},"title":"Developer Test"};
 
@@ -1377,7 +1377,7 @@ const devReducers = {
   URL: (data) => data instanceof URL ? data.toString() : void 0
 };
 const asyncContext = getContext("nuxt-dev", { asyncContext: true, AsyncLocalStorage });
-const _KkBUGW2FnA5ui9FVAkhvjwSYzrJBLAeAmQcGXRQYtk = (nitroApp) => {
+const _UbopzdCRVF2RQtm_npCG8ECc4H7m3Pe5w1cijPfKQ = (nitroApp) => {
   const handler = nitroApp.h3App.handler;
   nitroApp.h3App.handler = (event) => {
     return asyncContext.callAsync({ logs: [], event }, () => handler(event));
@@ -1447,8 +1447,8 @@ function onConsoleLog(callback) {
 }
 
 const plugins = [
-  _wlO3KjN6mwsnyZEPBHU7_x8S6lDqVxunpxtSMDVe2M,
-_KkBUGW2FnA5ui9FVAkhvjwSYzrJBLAeAmQcGXRQYtk
+  _NWcnhMM7CJz_exHgGcS9vWqt44PX5MWbSwLpIOteI,
+_UbopzdCRVF2RQtm_npCG8ECc4H7m3Pe5w1cijPfKQ
 ];
 
 const assets = {};
@@ -1476,7 +1476,7 @@ function getAsset (id) {
 
 const METHODS = /* @__PURE__ */ new Set(["HEAD", "GET"]);
 const EncodingMap = { gzip: ".gz", br: ".br" };
-const _LYOCjg = eventHandler((event) => {
+const _NKZMsT = eventHandler((event) => {
   if (event.method && !METHODS.has(event.method)) {
     return;
   }
@@ -1612,8 +1612,8 @@ function publicAssetsURL(...path) {
 
 const APP_ROOT_OPEN_TAG = `<${appRootTag}${propsToString(appRootAttrs)}>`;
 const APP_ROOT_CLOSE_TAG = `</${appRootTag}>`;
-const getServerEntry = () => import('file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/.nuxt//dist/server/server.mjs').then((r) => r.default || r);
-const getClientManifest = () => import('file://C:/Users/JUST%20FOR%20YOU/Desktop/nuxt3/.nuxt//dist/server/client.manifest.mjs').then((r) => r.default || r).then((r) => typeof r === "function" ? r() : r);
+const getServerEntry = () => import('file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/.nuxt//dist/server/server.mjs').then((r) => r.default || r);
+const getClientManifest = () => import('file://C:/Users/JUST%20FOR%20YOU/Desktop/%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%20(4)/nuxt-3-project/.nuxt//dist/server/client.manifest.mjs').then((r) => r.default || r).then((r) => typeof r === "function" ? r() : r);
 const getSSRRenderer = lazyCachedFunction(async () => {
   const createSSRApp = await getServerEntry();
   if (!createSSRApp) {
@@ -1861,17 +1861,17 @@ async function getIslandContext(event) {
   return ctx;
 }
 
-const _lazy_zN1TxI = () => Promise.resolve().then(function () { return robots_txt$1; });
-const _lazy_so9ukx = () => Promise.resolve().then(function () { return sitemap_xml$1; });
-const _lazy_LcYnaI = () => Promise.resolve().then(function () { return renderer$1; });
+const _lazy_s2MvkV = () => Promise.resolve().then(function () { return robots_txt$1; });
+const _lazy_usR4gs = () => Promise.resolve().then(function () { return sitemap_xml$1; });
+const _lazy_kFYGE7 = () => Promise.resolve().then(function () { return renderer$1; });
 
 const handlers = [
-  { route: '', handler: _LYOCjg, lazy: false, middleware: true, method: undefined },
-  { route: '/api/robots.txt', handler: _lazy_zN1TxI, lazy: true, middleware: false, method: undefined },
-  { route: '/api/sitemap.xml', handler: _lazy_so9ukx, lazy: true, middleware: false, method: undefined },
-  { route: '/__nuxt_error', handler: _lazy_LcYnaI, lazy: true, middleware: false, method: undefined },
+  { route: '', handler: _NKZMsT, lazy: false, middleware: true, method: undefined },
+  { route: '/api/robots.txt', handler: _lazy_s2MvkV, lazy: true, middleware: false, method: undefined },
+  { route: '/api/sitemap.xml', handler: _lazy_usR4gs, lazy: true, middleware: false, method: undefined },
+  { route: '/__nuxt_error', handler: _lazy_kFYGE7, lazy: true, middleware: false, method: undefined },
   { route: '/__nuxt_island/**', handler: _SxA8c9, lazy: false, middleware: false, method: undefined },
-  { route: '/**', handler: _lazy_LcYnaI, lazy: true, middleware: false, method: undefined }
+  { route: '/**', handler: _lazy_kFYGE7, lazy: true, middleware: false, method: undefined }
 ];
 
 function createNitroApp() {

@@ -99,6 +99,7 @@
 
 <script setup>
 import { useCartsStore } from './cart';
+import { useSEO } from '~/composables/useSEO';
 
 const cartStore = useCartsStore();
 const { cartList, cartCount, totalPrice } = storeToRefs(cartStore);

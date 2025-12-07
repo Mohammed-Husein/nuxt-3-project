@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useI18n } from '~/composables/useI18n'
   import { Toaster } from 'vue-sonner'
   import 'vue-sonner/style.css'
   

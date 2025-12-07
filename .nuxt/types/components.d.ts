@@ -17,8 +17,6 @@ interface _GlobalComponents {
   'IconsGooglePlay': typeof import("../../components/Icons/GooglePlay.vue")['default']
   'IconsTabler': typeof import("../../components/Icons/Tabler.vue")['default']
   'LayoutFooter': typeof import("../../components/Layout/Footer.vue")['default']
-  'LayoutHero': typeof import("../../components/Layout/Hero.vue")['default']
-  'LayoutJewelrySection': typeof import("../../components/Layout/JewelrySection.vue")['default']
   'LayoutLangsMenu': typeof import("../../components/Layout/LangsMenu.vue")['default']
   'LayoutNavbar': typeof import("../../components/Layout/Navbar.vue")['default']
   'LoginDialog': typeof import("../../components/LoginDialog.vue")['default']
@@ -51,8 +49,6 @@ interface _GlobalComponents {
   'LazyIconsGooglePlay': LazyComponent<typeof import("../../components/Icons/GooglePlay.vue")['default']>
   'LazyIconsTabler': LazyComponent<typeof import("../../components/Icons/Tabler.vue")['default']>
   'LazyLayoutFooter': LazyComponent<typeof import("../../components/Layout/Footer.vue")['default']>
-  'LazyLayoutHero': LazyComponent<typeof import("../../components/Layout/Hero.vue")['default']>
-  'LazyLayoutJewelrySection': LazyComponent<typeof import("../../components/Layout/JewelrySection.vue")['default']>
   'LazyLayoutLangsMenu': LazyComponent<typeof import("../../components/Layout/LangsMenu.vue")['default']>
   'LazyLayoutNavbar': LazyComponent<typeof import("../../components/Layout/Navbar.vue")['default']>
   'LazyLoginDialog': LazyComponent<typeof import("../../components/LoginDialog.vue")['default']>

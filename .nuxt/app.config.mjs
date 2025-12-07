@@ -16,6 +16,6 @@ if (import.meta.dev && !import.meta.nitro && import.meta.hot) {
 }
 /** client-end **/
 
-import cfg0 from "C:/Users/JUST FOR YOU/Desktop/nuxt3/app.config.ts"
+import cfg0 from "C:/Users/JUST FOR YOU/Desktop/مجلد جديد (4)/nuxt-3-project/app.config.ts"
 
 export default /*@__PURE__*/ defuFn(cfg0, inlineConfig)

@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { useI18n } from '~/composables/useI18n';
   const { locale, setLocale } = useI18n();
 
   const toggleLanguage = () => {

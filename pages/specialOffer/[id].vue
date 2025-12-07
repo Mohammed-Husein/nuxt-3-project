@@ -88,6 +88,8 @@
 <script setup>
 import { useSpecialOfferStore } from './specialoffer';
 import { useCartsStore } from '../carts/cart';
+import { useSEO } from '~/composables/useSEO';
+import { useToast } from '~/composables/useToast';
 
 const route = useRoute();
 const id = route.params.id;

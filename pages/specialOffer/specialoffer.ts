@@ -1,13 +1,11 @@
 import { GetAllProducts } from "./api/dto";
 import { PRODUCT_API } from "./api/endpoint";
+import { useApi } from '~/composables/useApi';
 
 
 export const useSpecialOfferStore = defineStore("special-offer", () => {
   const { GET } = useApi();
-  const createPagination = (page?: number) => {
-    const { pagination } = usePagination(page || 8);
-    return pagination;
-  };
+
 
   const specialOfferList = ref<GetAllProducts[]>([]);
   const offerDetails = ref([])
@@ -36,7 +34,6 @@ export const useSpecialOfferStore = defineStore("special-offer", () => {
     return{
         GetAllSpecialOffer,
         specialOfferList,
-        createPagination,
         GetDetailsSpecialOffer,
         offerDetails
     }

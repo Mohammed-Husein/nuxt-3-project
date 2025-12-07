@@ -1,3 +1,5 @@
+import { useLoading } from '~/composables/useLoading'
+
 export default defineNuxtPlugin((nuxtApp) => {
   const { startLoading , stopLoading } = useLoading();
     // navigation in pages

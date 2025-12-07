@@ -1,3 +1,5 @@
+import { useI18n } from '~/composables/useI18n'
+
 export default defineNuxtPlugin(() => {
   const { locale, dir } = useI18n()
 
